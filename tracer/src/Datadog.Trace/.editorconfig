@@ -50,3 +50,4 @@ dotnet_diagnostic.CA1853.severity = error # Unnecessary call to Dictionary.Conta
 dotnet_diagnostic.CA1855.severity = error # Use Span<T>.Clear() instead of Span<T>.Fill() - It is more efficient to call Span<T>.Clear() than calling Span<T>.Fill(default).
 dotnet_diagnostic.CA1856.severity = error # Incorrect usage of ConstantExpected attribute - The ConstantExpected attribute is not applied correctly on the parameter.
 dotnet_diagnostic.CA1857.severity = error # A constant is expected for the parameter - The parameter expects a constant for optimal performance.
+dotnet_diagnostic.CA1858.severity = error # Use StartsWith instead of IndexOf - It is more efficient to call String.StartsWith than to call String.IndexOf and then compare the result with zero.
