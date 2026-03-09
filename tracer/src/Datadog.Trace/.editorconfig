@@ -57,3 +57,4 @@ dotnet_diagnostic.CA1858.severity = error # Use StartsWith instead of IndexOf - 
 # dotnet_diagnostic.CA1862.severity = error # Use StringComparison method overloads for case-insensitive comparisons - Too many violations (~3), requires TFM guards
 dotnet_diagnostic.CA1863.severity = error # Use char overload - Use char overload to improve performance.
 dotnet_diagnostic.CA1864.severity = error # Prefer the IDictionary.TryAdd(TKey, TValue) method - Both ContainsKey and Add perform a lookup, which is redundant.
+# dotnet_diagnostic.CA1865.severity = error # Use char overload of StartsWith - Too many violations (~11)
