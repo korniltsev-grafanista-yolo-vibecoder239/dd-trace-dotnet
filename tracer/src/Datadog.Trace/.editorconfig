@@ -43,3 +43,4 @@ dotnet_diagnostic.CA1843.severity = error # Do not use WhenAll with a single tas
 # dotnet_diagnostic.CA1847.severity = error # Use char literal for a single character lookup - Too many violations (~10)
 dotnet_diagnostic.CA1848.severity = error # Use the LoggerMessage delegates - For improved performance, use the LoggerMessage delegates instead of calling LoggerExtensions methods.
 # dotnet_diagnostic.CA1849.severity = error # Call async methods when in an async method - Too many violations (~147)
+# dotnet_diagnostic.CA1850.severity = error # Prefer static HashData method over ComputeHash - Too many violations (~2), requires API availability checks
