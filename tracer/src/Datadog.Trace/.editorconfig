@@ -28,3 +28,4 @@ dotnet_diagnostic.CA1831.severity = error # Use AsSpan instead of Range-based in
 dotnet_diagnostic.CA1832.severity = error # Use AsSpan or AsMemory instead of Range-based indexers for getting ReadOnlySpan or ReadOnlyMemory portion of an array.
 dotnet_diagnostic.CA1833.severity = error # Use AsSpan or AsMemory instead of Range-based indexers for getting Span or Memory portion of an array.
 dotnet_diagnostic.CA1834.severity = error # Use StringBuilder.Append(char) for single character strings - StringBuilder has an Append overload that takes a char as its argument. Prefer calling the char overload for performance reasons.
+# dotnet_diagnostic.CA1835.severity = error # Prefer memory-based overloads of ReadAsync/WriteAsync - Too many violations (~19)
