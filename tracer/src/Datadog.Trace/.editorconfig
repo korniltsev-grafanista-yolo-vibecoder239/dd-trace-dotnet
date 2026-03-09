@@ -52,3 +52,4 @@ dotnet_diagnostic.CA1856.severity = error # Incorrect usage of ConstantExpected 
 dotnet_diagnostic.CA1857.severity = error # A constant is expected for the parameter - The parameter expects a constant for optimal performance.
 dotnet_diagnostic.CA1858.severity = error # Use StartsWith instead of IndexOf - It is more efficient to call String.StartsWith than to call String.IndexOf and then compare the result with zero.
 # dotnet_diagnostic.CA1859.severity = error # Use concrete types when possible - Too many violations (~41)
+# dotnet_diagnostic.CA1860.severity = error # Avoid using Enumerable.Any() extension method - Too many violations (~16)
