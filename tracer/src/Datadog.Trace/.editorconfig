@@ -36,3 +36,4 @@ dotnet_diagnostic.CA1839.severity = error # Use Environment.ProcessPath instead 
 dotnet_diagnostic.CA1840.severity = error # Use Environment.CurrentManagedThreadId instead of Thread.CurrentThread.ManagedThreadId.
 dotnet_diagnostic.CA1841.severity = error # Prefer Dictionary Contains methods - Calling Contains on the Keys or Values collection may often be more expensive than calling ContainsKey or ContainsValue on the dictionary itself.
 dotnet_diagnostic.CA1842.severity = error # Do not use WhenAll with a single task - Using WhenAll with a single task may result in performance loss. Await or return the task instead.
+dotnet_diagnostic.CA1843.severity = error # Do not use WhenAll with a single task - Using WaitAll with a single task may result in performance loss. Await or return the task instead.
