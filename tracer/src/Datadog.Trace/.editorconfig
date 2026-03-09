@@ -39,3 +39,4 @@ dotnet_diagnostic.CA1842.severity = error # Do not use WhenAll with a single tas
 dotnet_diagnostic.CA1843.severity = error # Do not use WhenAll with a single task - Using WaitAll with a single task may result in performance loss. Await or return the task instead.
 # dotnet_diagnostic.CA1844.severity = error # Provide memory-based overrides of async methods when subclassing Stream - Too disruptive, requires adding new method overrides
 # dotnet_diagnostic.CA1845.severity = error # Use span-based string.Concat - Requires TFM-conditional code for AsSpan
+# dotnet_diagnostic.CA1846.severity = error # Prefer AsSpan over Substring - Too many violations (~3), requires TFM-conditional code
