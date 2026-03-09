@@ -40,3 +40,4 @@ dotnet_diagnostic.CA1843.severity = error # Do not use WhenAll with a single tas
 # dotnet_diagnostic.CA1844.severity = error # Provide memory-based overrides of async methods when subclassing Stream - Too disruptive, requires adding new method overrides
 # dotnet_diagnostic.CA1845.severity = error # Use span-based string.Concat - Requires TFM-conditional code for AsSpan
 # dotnet_diagnostic.CA1846.severity = error # Prefer AsSpan over Substring - Too many violations (~3), requires TFM-conditional code
+# dotnet_diagnostic.CA1847.severity = error # Use char literal for a single character lookup - Too many violations (~10)
