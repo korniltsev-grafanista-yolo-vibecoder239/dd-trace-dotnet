@@ -61,3 +61,4 @@ dotnet_diagnostic.CA1864.severity = error # Prefer the IDictionary.TryAdd(TKey, 
 # dotnet_diagnostic.CA1866.severity = error # Use char overload of EndsWith - Too many violations (~28)
 # dotnet_diagnostic.CA1867.severity = error # Use char overload - Too many violations (~3), some require TFM guards
 dotnet_diagnostic.CA1868.severity = error # Unnecessary call to Contains for sets - Both ISet<T>.Add(T) and ICollection<T>.Remove(T) perform a lookup, which makes it redundant to call ICollection<T>.Contains(T) beforehand.
+dotnet_diagnostic.CA1869.severity = error # Cache and reuse JsonSerializerOptions instances - Using a local JsonSerializerOptions instance can substantially degrade performance.
