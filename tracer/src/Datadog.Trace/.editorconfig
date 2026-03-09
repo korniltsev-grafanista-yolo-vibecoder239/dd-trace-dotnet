@@ -30,3 +30,4 @@ dotnet_diagnostic.CA1833.severity = error # Use AsSpan or AsMemory instead of Ra
 dotnet_diagnostic.CA1834.severity = error # Use StringBuilder.Append(char) for single character strings - StringBuilder has an Append overload that takes a char as its argument. Prefer calling the char overload for performance reasons.
 # dotnet_diagnostic.CA1835.severity = error # Prefer memory-based overloads of ReadAsync/WriteAsync - Too many violations (~19)
 dotnet_diagnostic.CA1836.severity = error # Prefer IsEmpty over Count when available - Prefer IsEmpty property that is more efficient than Count, Length, or Count<T>() to determine whether the object contains or not any items.
+dotnet_diagnostic.CA1837.severity = error # Use Environment.ProcessId instead of Process.GetCurrentProcess().Id.
