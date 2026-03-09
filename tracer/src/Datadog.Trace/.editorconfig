@@ -64,3 +64,4 @@ dotnet_diagnostic.CA1868.severity = error # Unnecessary call to Contains for set
 dotnet_diagnostic.CA1869.severity = error # Cache and reuse JsonSerializerOptions instances - Using a local JsonSerializerOptions instance can substantially degrade performance.
 dotnet_diagnostic.CA1870.severity = error # Use a cached SearchValues instance - Using a cached SearchValues instance is more efficient than passing values to IndexOfAny or ContainsAny directly.
 dotnet_diagnostic.CA1871.severity = error # Do not pass a nullable struct to ArgumentNullException.ThrowIfNull.
+# dotnet_diagnostic.CA1872.severity = error # Prefer Convert.ToHexString over BitConverter.ToString - Requires TFM guards (Convert.ToHexString is .NET 5+)
