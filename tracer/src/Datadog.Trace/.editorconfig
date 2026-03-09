@@ -63,3 +63,4 @@ dotnet_diagnostic.CA1864.severity = error # Prefer the IDictionary.TryAdd(TKey, 
 dotnet_diagnostic.CA1868.severity = error # Unnecessary call to Contains for sets - Both ISet<T>.Add(T) and ICollection<T>.Remove(T) perform a lookup, which makes it redundant to call ICollection<T>.Contains(T) beforehand.
 dotnet_diagnostic.CA1869.severity = error # Cache and reuse JsonSerializerOptions instances - Using a local JsonSerializerOptions instance can substantially degrade performance.
 dotnet_diagnostic.CA1870.severity = error # Use a cached SearchValues instance - Using a cached SearchValues instance is more efficient than passing values to IndexOfAny or ContainsAny directly.
+dotnet_diagnostic.CA1871.severity = error # Do not pass a nullable struct to ArgumentNullException.ThrowIfNull.
